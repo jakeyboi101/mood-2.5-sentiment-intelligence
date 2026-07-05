@@ -1,0 +1,14 @@
+# Core data stack
+numpy
+pandas
+requests
+python-dotenv
+nltk
+matplotlib
+
+# Optional but recommended for full article sentiment ensemble
+transformers
+torch
+
+# Testing
+pytest

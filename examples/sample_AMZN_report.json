@@ -1,0 +1,26 @@
+{
+  "ticker": "AMZN",
+  "project": "Mood",
+  "description": "Safe sample report demonstrating the frontend-ready shape. Values are illustrative, not live financial advice.",
+  "mood_score": 61.8,
+  "mood_label": "moderately_positive",
+  "report_confidence": "low",
+  "source_counts": {
+    "news": 3,
+    "social": 0
+  },
+  "warnings": [
+    "Sample output. Not investment advice.",
+    "Live NewsAPI results require NEWS_API_KEY."
+  ],
+  "top_positive": [
+    {
+      "title": "Amazon shares rise after AWS revenue beats expectations",
+      "source": "Example Financial News",
+      "sentiment_score": 0.72,
+      "include_in_score": "full"
+    }
+  ],
+  "top_negative": [],
+  "generated_at": "2026-07-04T00:00:00Z"
+}
