@@ -193,18 +193,6 @@ examples/sample_AMZN_report.json
 
 Live outputs are intentionally not committed by default.
 
-## Portfolio talking points
-
-This project demonstrates that I can:
-
-- Build an applied NLP pipeline for financial text
-- Retrieve and normalize live API data
-- Design relevance filtering for noisy real-world inputs
-- Diagnose and patch false positives without overfitting the full system
-- Add a shadow-mode classifier to compare new AI logic safely against legacy rules
-- Generate stable JSON outputs for frontend/backend integration
-- Write regression tests for known AI data-quality failures
-- Refactor a notebook prototype toward a production-style Python project
 
 ## Roadmap
 
